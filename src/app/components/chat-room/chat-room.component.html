@@ -3,37 +3,63 @@
 
 <div class="chatRoom">
             <!-- <i class="mic-icon"></i> -->
-            <div class="mic-shadow">
 
-                <div class="mic-shadow-div">
-                    <img src="../../../assets/images/buddyicon.png" alt="">
+            <div class="leftDiv">
+                <div class="message" style="border: none;"></div>
+            </div>
+            <div class="centerDiv">
+
+                <div class="mic-shadow">
+                    
+                    <div class="mic-shadow-div">
+                        <img src="../../../assets/images/buddyicon.png" alt="">
+                    </div>
+            </div>
+            
+            <div class="menuBar">
+                <button class="menuButton">
+                    <span class="material-symbols-outlined">
+                        replay
+                    </span>
+                </button>
+                <button (click)="stopChat()" class="menuButton">
+                    <span class="material-symbols-outlined">
+                        pause
+                    </span>
+                </button>
+                <button class="menuButton" (click)="initChat()">
+                    <span class="material-symbols-outlined">
+                        play_arrow
+                    </span>
+                </button>
+                <button class="menuButton">
+                    <span class="material-symbols-outlined">
+                        replay
+                    </span>
+                </button>
+            </div>
+            
+            <div class="automaticText">
+                <span>Olá tudo bem com você ?</span>
+            </div>
+        </div>
+        <div class="rightDiv" >
+
+            <div class="message" *ngFor="let message of messages">
+
+                <div class="avatar">
+                    <div class="avatarImg">
+                        <img src="../../../assets/images/buddyicon.png" alt="">
+                    </div>
+                    <span class="avatarName">{{message.by}}</span>
                 </div>
+
+                <div class="messageContent">
+                    <span>{{message.message}}</span>
+                </div>
+
             </div>
 
-      <div class="menuBar">
-        <button class="menuButton">
-            <span class="material-symbols-outlined">
-                replay
-            </span>
-        </button>
-        <button class="menuButton">
-            <span class="material-symbols-outlined">
-                pause
-            </span>
-        </button>
-        <button class="menuButton">
-            <span class="material-symbols-outlined">
-                play_arrow
-            </span>
-        </button>
-        <button class="menuButton">
-            <span class="material-symbols-outlined">
-                replay
-            </span>
-        </button>
-      </div>
 
-      <div class="automaticText">
-        <span>Olá tudo bem com você ?</span>
-      </div>
+        </div>
 </div>

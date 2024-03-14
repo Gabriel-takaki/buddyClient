@@ -21,6 +21,7 @@ export class AudioRecorderService {
 
   constructor(private socketService: SocketServiceService) { }
 
+ 
 
   initRecording() {
     console.log('initRecording');
@@ -57,7 +58,7 @@ export class AudioRecorderService {
 
       this.processor.port.onmessage = (event: MessageEvent<ArrayBufferLike>) => {
         const audioData = event.data;
-        this.sendAudio(audioData);
+          this.sendAudio(audioData);
       }
     };
     navigator.mediaDevices.getUserMedia(constraints).then(handleSuccess);
@@ -65,6 +66,11 @@ export class AudioRecorderService {
 
 stopRecording() {
     this.closeAll();
+  }
+
+  pauseMic(){
+   // interrupt the audio record for a while
+
   }
 
   /**
