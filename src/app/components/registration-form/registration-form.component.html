@@ -1,0 +1,14 @@
+
+<form  class="registrationForm">
+    <h1  >
+        Para logar no sistema, informe sua <span style="color: #0ccac1;">matricula </span> 
+    </h1>
+    
+    <mat-form-field appearance="outline" style="width: 400px;">
+        <input matInput placeholder="Sua matricula" [(ngModel)]="registrationNum" [ngModelOptions]="{standalone: true}">
+    </mat-form-field>
+
+    <button (click)="submitForm()" class="mainButton">
+        Login
+    </button>
+</form>

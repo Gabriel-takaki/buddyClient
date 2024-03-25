@@ -1,15 +1,20 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { ChatRoomComponent } from './components/chat-room/chat-room.component';
+import { ChatRoomComponent } from './screens/chat-room/chat-room.component';
+import { IntitRoomComponent } from './screens/intit-room/intit-room.component';
 
 const routes: Routes = [
+  {
+    path: 'init-room',
+    component: IntitRoomComponent
+  },
   {
     path: 'chat-room',
     component: ChatRoomComponent
   },
   {
     path: '',
-    redirectTo: 'chat-room',
+    redirectTo: 'init-room',
     pathMatch: 'full'
   }
 ];

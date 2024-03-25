@@ -1,0 +1,5 @@
+<div class="initRoom">
+    <app-registration-form *ngIf="step == 0" (registNumber)="getRegistrationNumber($event)" ></app-registration-form>
+    <app-chat-settings-form *ngIf="step == 1" (emmitSetting)="initSettings($event)" ></app-chat-settings-form>
+</div>
+

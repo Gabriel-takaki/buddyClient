@@ -5,7 +5,10 @@
             <!-- <i class="mic-icon"></i> -->
 
             <div class="leftDiv">
-                <div class="message" style="border: none;"></div>
+                <div *ngIf="errorMessage" class="errorMessage">
+                    <span style="font-size: 1.3rem; color: rgb(228, 98, 11); margin-bottom: 10px; ">{{errorMessage.text}}</span>
+                    <span> {{errorMessage.explanation}} </span>
+                </div>
             </div>
             <div class="centerDiv">
 
@@ -40,7 +43,7 @@
             </div>
             
             <div class="automaticText">
-                <span>Olá tudo bem com você ?</span>
+                <!-- <span>Olá tudo bem com você ?</span> -->
             </div>
         </div>
         <div class="rightDiv" >
@@ -54,8 +57,19 @@
                     <span class="avatarName">{{message.by}}</span>
                 </div>
 
-                <div class="messageContent">
-                    <span>{{message.message}}</span>
+                <div class="messageContent" *ngIf="message.by == 'buddy'">
+                    <span style="color: #fff;">{{message.message}}</span>
+                </div>
+
+                <div class="messageContent" *ngIf="message.by == 'me'" style="display: flex; flex-wrap: wrap;">
+                    <div *ngFor="let text of message.message" style="display: flex; flex-direction: row;">
+                        <span (mouseover)="showErrorMessage(text)" *ngIf="text.hasError == true" style="color: rgb(235, 109, 7); line-height: 1.2; margin-right: 5px;cursor: pointer; width: 100%; flex-wrap: wrap;">
+                            {{text.text}}
+                        </span>
+                        <span *ngIf="text.hasError == false" style="color: #fff; display: flex; line-height: 1.2; margin-right: 5px;"  >{{text.text}}<span> 
+                        </span>
+                    </span>
+                    </div>
                 </div>
 
             </div>

@@ -9,6 +9,13 @@
 
 .leftDiv{
   padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: initial;
+  height: 90%;
+  overflow-y: auto;
+  min-width: 400px;
+  padding: 30px;
 }
 
 .centerDiv{
@@ -189,11 +196,16 @@
   display: flex;
   flex-direction: column;
   align-items: initial;
-  justify-content: space-between;
   height: 90%;
+  overflow-y: auto;
+  min-width: 400px;
   padding: 30px;
 }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
   .message{
+    margin-bottom: 20px;
     width: 440px;
     border-radius: 20px;
     border: 1px solid #bbb7b7;
@@ -230,4 +242,16 @@
     padding: 20px;
     font-size: 1rem;
     letter-spacing: 1px;
+  }
+
+
+  .errorMessage{
+    border: 1px solid #fff;
+    color: #fff;
+    border-radius: 20px;
+    width: 400px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+
   }

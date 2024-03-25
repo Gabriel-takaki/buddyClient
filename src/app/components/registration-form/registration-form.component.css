@@ -1,0 +1,14 @@
+.registrationForm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.registrationForm h1{
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+}

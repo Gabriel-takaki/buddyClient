@@ -21,8 +21,6 @@ export class AudioRecorderService {
 
   constructor(private socketService: SocketServiceService) { }
 
- 
-
   initRecording() {
     console.log('initRecording');
     this.socketService.emit('startGoogleCloudStream', {

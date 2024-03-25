@@ -1,0 +1,8 @@
+.initRoom{
+    background-image: radial-gradient(circle, #1a1b1b, #151616, #111111, #0f0f0f, #0c0c0c);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

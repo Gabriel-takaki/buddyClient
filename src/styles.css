@@ -10,3 +10,18 @@
 /* body{
     min-width: 700px;
 } */
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+
+.mainButton{
+    background-color: #0ccac1;
+    color: #0b313a;
+    padding: 10px 20px;
+    font-size: 1.3rem;
+    font-weight: 500;
+    cursor: pointer;
+    min-width: 100px;
+    border: none;
+    border-radius: 10px;
+}
