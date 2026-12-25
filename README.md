@@ -2,7 +2,7 @@
 
 # Buddy · Inglês no navegador
 
-**Interface** em Angular e TypeScript · [Servidor de voz](https://github.com/Gabriel-takaki/falaAiServer) · [Testes de áudio](test/audio-processor.test.cjs)
+[English](README.en.md) · **Interface** em Angular e TypeScript · [Servidor de voz](https://github.com/Gabriel-takaki/falaAiServer) · [Testes de áudio](test/audio-processor.test.cjs)
 
 O Buddy é um protótipo de prática de inglês por voz. Você fala, ouve uma resposta e pode consultar as correções na própria conversa.
 
